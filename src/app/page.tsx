@@ -139,7 +139,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Philosophy of Quality."
       description="At LuxeDrop, we believe in less but better. We curate only the finest items that blend form, function, and enduring beauty into your daily life."
-      imageSrc="http://img.b2bpic.net/free-photo/decoration-living-room_169016-5365.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/decoration-living-room_169016-5365.jpg?_wi=1"
       imageAlt="Minimalist decor"
     />
   </div>
@@ -161,7 +161,7 @@ export default function LandingPage() {
           title: "Global Logistics",
           subtitle: "Fast and safe",
           description: "We ensure your premium goods arrive securely to your doorstep, worldwide.",
-          imageSrc: "http://img.b2bpic.net/free-photo/decoration-living-room_169016-5365.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/decoration-living-room_169016-5365.jpg?_wi=2",
         },
         {
           tag: "Service",
